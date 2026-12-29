@@ -1,0 +1,5 @@
+INFO Service started
+INFO User request received
+WARNING Slow response
+ERROR Request failed
+INFO Service recovered
